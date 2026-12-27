@@ -1,0 +1,102 @@
+[
+  {
+    "id": "usr-admin-1",
+    "name": "Vikram Joshi",
+    "email": "admin@nagriknow.demo",
+    "passwordHash": "$2a$10$eGgZ4gfqpYs54SC5pJJ59.N5b1F4vN6LTipC2EMe0l8xdGUKKN4x2",
+    "role": "admin",
+    "city": "Indore",
+    "phone": "+91-98260-00001",
+    "points": 0,
+    "savedFacilities": [],
+    "assignedFacilityIds": [],
+    "createdAt": "2026-08-29T05:02:48.814Z"
+  },
+  {
+    "id": "usr-op-indore",
+    "name": "Rajesh Verma",
+    "email": "indore.operator@nagriknow.demo",
+    "passwordHash": "$2a$10$TOMzdXWWz/31iwn26530tujX/yJFw3rIG5RGYemoFh/PXbG1/BL16",
+    "role": "operator",
+    "city": "Indore",
+    "zone": "Central & East Indore",
+    "phone": "+91-98260-11101",
+    "points": 0,
+    "savedFacilities": [],
+    "assignedFacilityIds": [
+      "fac-ind-01",
+      "fac-ind-02",
+      "fac-ind-03",
+      "fac-ind-04",
+      "fac-ind-05",
+      "fac-ind-06",
+      "fac-ind-07",
+      "fac-ind-08",
+      "fac-ind-09",
+      "fac-ind-10",
+      "fac-ind-11",
+      "fac-ind-12",
+      "fac-ind-13",
+      "fac-ind-14"
+    ],
+    "createdAt": "2026-09-28T05:02:48.887Z"
+  },
+  {
+    "id": "usr-op-ujjain",
+    "name": "Sunita Parmar",
+    "email": "ujjain.operator@nagriknow.demo",
+    "passwordHash": "$2a$10$oI5ebY4mwtWa.ycWUfxwLOjXLh4Ym3FrnI1YAhWlfN.2O/PZcl3Nm",
+    "role": "operator",
+    "city": "Ujjain",
+    "zone": "Mahakal & Freeganj Zone",
+    "phone": "+91-98260-22202",
+    "points": 0,
+    "savedFacilities": [],
+    "assignedFacilityIds": [
+      "fac-ujj-01",
+      "fac-ujj-02",
+      "fac-ujj-03",
+      "fac-ujj-04",
+      "fac-ujj-05",
+      "fac-ujj-06",
+      "fac-ujj-07",
+      "fac-ujj-08",
+      "fac-ujj-09",
+      "fac-ujj-10"
+    ],
+    "createdAt": "2026-10-03T05:02:48.961Z"
+  },
+  {
+    "id": "usr-cit-1",
+    "name": "Aarav Kulkarni",
+    "email": "aarav@nagriknow.demo",
+    "passwordHash": "$2a$10$JhjZ2xGaI1ZvJ5i8kKZKsO9KMM1KTVFBahwv2vTewDypQBD7F8pqi",
+    "role": "citizen",
+    "city": "Indore",
+    "phone": "+91-98260-33303",
+    "points": 55,
+    "savedFacilities": [
+      "fac-ind-01",
+      "fac-ind-03",
+      "fac-ind-10"
+    ],
+    "assignedFacilityIds": [],
+    "createdAt": "2026-11-12T05:02:49.035Z"
+  },
+  {
+    "id": "usr-cit-2",
+    "name": "Priya Sharma",
+    "email": "priya@nagriknow.demo",
+    "passwordHash": "$2a$10$3.T8lb5vydFLaBu6RMHbfOAC7K4pjkiYN5pdpAFXQt/lu/MAzIkai",
+    "role": "citizen",
+    "city": "Ujjain",
+    "phone": "+91-98260-44404",
+    "points": 35,
+    "savedFacilities": [
+      "fac-ujj-01",
+      "fac-ujj-04"
+    ],
+    "assignedFacilityIds": [],
+    "createdAt": "2026-11-27T05:02:49.107Z"
+  }
+]

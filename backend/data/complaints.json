@@ -1,0 +1,188 @@
+[
+  {
+    "id": "CMP-1001",
+    "facilityId": "fac-ind-09",
+    "facilityName": "Palasia Solar Charging Kiosk",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "issueType": "Broken Facility",
+    "description": "Three USB charging ports on the left panel are loose and not supplying power. (Demo complaint)",
+    "imageUrl": null,
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignedOperatorId": "usr-op-indore",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Citizen submitted issue.",
+        "at": "2026-12-17T05:02:49.107Z",
+        "by": "Aarav Kulkarni"
+      },
+      {
+        "status": "Assigned",
+        "note": "Assigned to Indore operator team.",
+        "at": "2026-12-19T05:02:49.107Z",
+        "by": "Vikram Joshi"
+      },
+      {
+        "status": "In Progress",
+        "note": "Replacement USB module ordered and wiring check started.",
+        "at": "2026-12-24T05:02:49.107Z",
+        "by": "Rajesh Verma"
+      }
+    ],
+    "createdAt": "2026-12-17T05:02:49.107Z",
+    "updatedAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "CMP-1002",
+    "facilityId": "fac-ind-11",
+    "facilityName": "Rau Circle Drinking Water Booth",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "issueType": "Drinking Water Unavailable",
+    "description": "No water flowing from either steel tap since morning. Overhead tank appears empty. (Demo complaint)",
+    "imageUrl": null,
+    "status": "Assigned",
+    "priority": "High",
+    "assignedOperatorId": "usr-op-indore",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Urgent water outage reported.",
+        "at": "2026-12-21T05:02:49.107Z",
+        "by": "Aarav Kulkarni"
+      },
+      {
+        "status": "Under Review",
+        "note": "Confirmed by control desk.",
+        "at": "2026-12-22T05:02:49.107Z",
+        "by": "Vikram Joshi"
+      },
+      {
+        "status": "Assigned",
+        "note": "Dispatched to Zone 6 water maintenance crew.",
+        "at": "2026-12-23T05:02:49.107Z",
+        "by": "Vikram Joshi"
+      }
+    ],
+    "createdAt": "2026-12-21T05:02:49.107Z",
+    "updatedAt": "2026-12-23T05:02:49.107Z"
+  },
+  {
+    "id": "CMP-1003",
+    "facilityId": "fac-ind-06",
+    "facilityName": "Sarwate Public Rain & Night Shelter",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "issueType": "Waterlogging",
+    "description": "Rainwater accumulates right outside the main shelter entry causing slippery mud. (Demo complaint)",
+    "imageUrl": null,
+    "status": "Under Review",
+    "priority": "High",
+    "assignedOperatorId": "usr-op-indore",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Reported during shower simulation.",
+        "at": "2026-12-23T05:02:49.107Z",
+        "by": "Aarav Kulkarni"
+      },
+      {
+        "status": "Under Review",
+        "note": "Drainage team review scheduled.",
+        "at": "2026-12-25T05:02:49.107Z",
+        "by": "Vikram Joshi"
+      }
+    ],
+    "createdAt": "2026-12-23T05:02:49.107Z",
+    "updatedAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "CMP-1004",
+    "facilityId": "fac-ujj-08",
+    "facilityName": "Dewas Gate Safe Public Shelter",
+    "city": "Ujjain",
+    "userId": "usr-cit-2",
+    "userName": "Priya Sharma",
+    "issueType": "Waterlogging",
+    "description": "Side drain is blocked by plastic waste, leading to standing water near seating bay. (Demo complaint)",
+    "imageUrl": null,
+    "status": "Submitted",
+    "priority": "High",
+    "assignedOperatorId": "usr-op-ujjain",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Submitted with location marker.",
+        "at": "2026-12-25T05:02:49.107Z",
+        "by": "Priya Sharma"
+      }
+    ],
+    "createdAt": "2026-12-25T05:02:49.107Z",
+    "updatedAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "CMP-1005",
+    "facilityId": "fac-ujj-02",
+    "facilityName": "Ram Ghat Public Toilet Block",
+    "city": "Ujjain",
+    "userId": "usr-cit-2",
+    "userName": "Priya Sharma",
+    "issueType": "Cleanliness Problem",
+    "description": "Soap dispenser was empty during evening hours. (Demo complaint)",
+    "imageUrl": null,
+    "status": "Resolved",
+    "priority": "Low",
+    "assignedOperatorId": "usr-op-ujjain",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Reported empty soap dispenser.",
+        "at": "2026-12-13T05:02:49.107Z",
+        "by": "Priya Sharma"
+      },
+      {
+        "status": "In Progress",
+        "note": "Staff dispatched for refill and cleaning.",
+        "at": "2026-12-14T05:02:49.107Z",
+        "by": "Sunita Parmar"
+      },
+      {
+        "status": "Resolved",
+        "note": "Dispenser refilled and deep cleaning completed.",
+        "at": "2026-12-15T05:02:49.107Z",
+        "by": "Sunita Parmar"
+      }
+    ],
+    "createdAt": "2026-12-13T05:02:49.107Z",
+    "updatedAt": "2026-12-15T05:02:49.107Z"
+  },
+  {
+    "id": "CMP-1006",
+    "facilityId": "fac-ind-14",
+    "facilityName": "Sudama Nagar Covered Bus Stop",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "issueType": "Accessibility Problem",
+    "description": "No curb ramp present for wheelchair users to reach the bus shelter bench. (Demo complaint)",
+    "imageUrl": null,
+    "status": "Submitted",
+    "priority": "Medium",
+    "assignedOperatorId": "usr-op-indore",
+    "statusHistory": [
+      {
+        "status": "Submitted",
+        "note": "Accessibility audit note submitted.",
+        "at": "2026-12-26T05:02:49.107Z",
+        "by": "Aarav Kulkarni"
+      }
+    ],
+    "createdAt": "2026-12-26T05:02:49.107Z",
+    "updatedAt": "2026-12-26T05:02:49.107Z"
+  }
+]

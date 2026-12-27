@@ -1,0 +1,50 @@
+[
+  {
+    "id": "VER-2001",
+    "facilityId": "fac-ind-02",
+    "facilityName": "56 Dukan Chilled Water ATM",
+    "qrCode": "NN-IND-002",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "statusObserved": "open",
+    "cleanlinessScore": 90,
+    "functionalityScore": 88,
+    "accessibilityScore": 76,
+    "notes": "Chilled RO water flowing smoothly, area tidy. (Demo verification)",
+    "pointsAwarded": 15,
+    "createdAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "VER-2002",
+    "facilityId": "fac-ind-10",
+    "facilityName": "Nehru Park Cooling Centre",
+    "qrCode": "NN-IND-010",
+    "city": "Indore",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "statusObserved": "open",
+    "cleanlinessScore": 88,
+    "functionalityScore": 85,
+    "accessibilityScore": 84,
+    "notes": "Coolers and water cans stocked. (Demo verification)",
+    "pointsAwarded": 15,
+    "createdAt": "2026-12-23T05:02:49.107Z"
+  },
+  {
+    "id": "VER-2003",
+    "facilityId": "fac-ujj-01",
+    "facilityName": "Mahakal Lok Cooling & Hydration Hall",
+    "qrCode": "NN-UJJ-001",
+    "city": "Ujjain",
+    "userId": "usr-cit-2",
+    "userName": "Priya Sharma",
+    "statusObserved": "open",
+    "cleanlinessScore": 91,
+    "functionalityScore": 89,
+    "accessibilityScore": 90,
+    "notes": "Mist fans and signage working well. (Demo verification)",
+    "pointsAwarded": 15,
+    "createdAt": "2026-12-24T05:02:49.107Z"
+  }
+]

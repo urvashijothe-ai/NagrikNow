@@ -1,0 +1,13 @@
+{
+  "name": "nagriknow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NagrikNow — Smart Public Infrastructure & Climate Resilience Platform (Indore & Ujjain demo)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "seed": "npm --prefix backend run seed",
+    "build": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend start",
+    "start:frontend": "npm --prefix frontend run dev"
+  }
+}

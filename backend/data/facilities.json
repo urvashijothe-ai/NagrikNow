@@ -1,0 +1,977 @@
+[
+  {
+    "id": "fac-ind-01",
+    "qrCode": "NN-IND-001",
+    "name": "Rajwada Smart Public Toilet Complex",
+    "nameHi": "राजवाड़ा स्मार्ट सार्वजनिक शौचालय परिसर",
+    "category": "Public Toilets",
+    "city": "Indore",
+    "zone": "Zone 1 - Central",
+    "address": "Near Rajwada Palace Garden, MG Road, Indore (Sample Location)",
+    "lat": 22.7186,
+    "lng": 75.8557,
+    "status": "open",
+    "openingHours": "06:00 AM - 10:30 PM",
+    "amenities": [
+      "Separate Men/Women",
+      "Wheelchair Ramp",
+      "Handwash & Soap",
+      "Sanitary Napkin Vending",
+      "LED Lighting"
+    ],
+    "accessibilityFeatures": [
+      "Step-free ramp",
+      "Grab rails",
+      "Wide door (95 cm)",
+      "Tactile entry"
+    ],
+    "cleanlinessScore": 86,
+    "functionalityScore": 84,
+    "accessibilityScore": 82,
+    "maintenanceScore": 80,
+    "lastVerifiedAt": "2026-12-24T05:02:49.107Z",
+    "verifiedByCount": 14,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [],
+    "description": "Demo sample record representing a central heritage-zone toilet block with attendant support.",
+    "isDemo": true,
+    "reviews": [
+      {
+        "id": "rev-1",
+        "userId": "usr-cit-1",
+        "userName": "Aarav Kulkarni",
+        "rating": 4,
+        "comment": "Clean and well lit during evening market hours. (Sample review)",
+        "createdAt": "2026-12-23T05:02:49.107Z"
+      }
+    ],
+    "createdAt": "2026-08-29T05:02:49.107Z",
+    "updatedAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-02",
+    "qrCode": "NN-IND-002",
+    "name": "56 Dukan Chilled Water ATM",
+    "nameHi": "56 दुकान शीतल जल एटीएम",
+    "category": "Drinking Water Points",
+    "city": "Indore",
+    "zone": "Zone 2 - East Central",
+    "address": "Chappan Dukan Entrance Plaza, New Palasia, Indore (Sample Location)",
+    "lat": 22.7244,
+    "lng": 75.8839,
+    "status": "open",
+    "openingHours": "07:00 AM - 11:00 PM",
+    "amenities": [
+      "RO Purified Water",
+      "Chilled Dispenser",
+      "Bottle Refill Nozzle",
+      "Drainage Tray",
+      "Shaded Roof"
+    ],
+    "accessibilityFeatures": [
+      "Low-height tap",
+      "Level paving"
+    ],
+    "cleanlinessScore": 90,
+    "functionalityScore": 88,
+    "accessibilityScore": 76,
+    "maintenanceScore": 85,
+    "lastVerifiedAt": "2026-12-25T05:02:49.107Z",
+    "verifiedByCount": 22,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat"
+    ],
+    "description": "Demo sample RO water dispenser serving pedestrians and food-street visitors.",
+    "isDemo": true,
+    "reviews": [
+      {
+        "id": "rev-2",
+        "userId": "usr-cit-1",
+        "userName": "Aarav Kulkarni",
+        "rating": 5,
+        "comment": "Cool water available even at afternoon peak. (Sample review)",
+        "createdAt": "2026-12-25T05:02:49.107Z"
+      }
+    ],
+    "createdAt": "2026-09-08T05:02:49.107Z",
+    "updatedAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-03",
+    "qrCode": "NN-IND-003",
+    "name": "Meghdoot Upvan Green Park",
+    "nameHi": "मेघदूत उपवन हरित उद्यान",
+    "category": "Parks and Green Spaces",
+    "city": "Indore",
+    "zone": "Zone 4 - Vijay Nagar",
+    "address": "Scheme No. 54, Vijay Nagar, Indore (Sample Location)",
+    "lat": 22.7533,
+    "lng": 75.8937,
+    "status": "open",
+    "openingHours": "05:30 AM - 09:00 PM",
+    "amenities": [
+      "Dense Tree Canopy",
+      "Walking Track",
+      "Shaded Gazebos",
+      "Drinking Water",
+      "Open Gym",
+      "Children Area"
+    ],
+    "accessibilityFeatures": [
+      "Paved loop path",
+      "Bench armrests",
+      "Step-free north gate"
+    ],
+    "cleanlinessScore": 84,
+    "functionalityScore": 86,
+    "accessibilityScore": 80,
+    "maintenanceScore": 82,
+    "lastVerifiedAt": "2026-12-19T05:02:49.107Z",
+    "verifiedByCount": 19,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat",
+      "green"
+    ],
+    "description": "Demo sample urban park providing heat relief, tree shade, and community recreation.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-07-30T05:02:49.107Z",
+    "updatedAt": "2026-12-19T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-04",
+    "qrCode": "NN-IND-004",
+    "name": "Sarafa Shaded Resting Plaza",
+    "nameHi": "सराफा छायादार विश्राम स्थल",
+    "category": "Public Resting Spaces",
+    "city": "Indore",
+    "zone": "Zone 1 - Central",
+    "address": "Bada Sarafa Corner, Old Indore (Sample Location)",
+    "lat": 22.7155,
+    "lng": 75.8532,
+    "status": "open",
+    "openingHours": "08:00 AM - 10:00 PM",
+    "amenities": [
+      "Shaded Canopy",
+      "Stone Benches",
+      "Ceiling Fans",
+      "Waste Bins"
+    ],
+    "accessibilityFeatures": [
+      "Wheelchair bay next to bench",
+      "Anti-slip tiles"
+    ],
+    "cleanlinessScore": 68,
+    "functionalityScore": 72,
+    "accessibilityScore": 70,
+    "maintenanceScore": 64,
+    "lastVerifiedAt": "2026-12-05T05:02:49.107Z",
+    "verifiedByCount": 7,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat",
+      "rain"
+    ],
+    "description": "Demo sample pedestrian rest plaza designed for senior citizens and commuters.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-18T05:02:49.107Z",
+    "updatedAt": "2026-12-05T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-05",
+    "qrCode": "NN-IND-005",
+    "name": "Collectorate Accessible Civic Hub",
+    "nameHi": "कलेक्टरेट सुगम नागरिक सुविधा केंद्र",
+    "category": "Wheelchair Accessible Facilities",
+    "city": "Indore",
+    "zone": "Zone 3 - West Central",
+    "address": "Collectorate Road, Moti Tabela, Indore (Sample Location)",
+    "lat": 22.7077,
+    "lng": 75.8501,
+    "status": "open",
+    "openingHours": "09:00 AM - 06:30 PM",
+    "amenities": [
+      "Accessible Washroom",
+      "Elevator",
+      "Wheelchair Loan Desk",
+      "Tactile Signage",
+      "Help Counter"
+    ],
+    "accessibilityFeatures": [
+      "1:12 slope ramp",
+      "Braille signage",
+      "Accessible parking",
+      "Audio signal"
+    ],
+    "cleanlinessScore": 82,
+    "functionalityScore": 80,
+    "accessibilityScore": 95,
+    "maintenanceScore": 78,
+    "lastVerifiedAt": "2026-12-21T05:02:49.107Z",
+    "verifiedByCount": 11,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat"
+    ],
+    "description": "Demo sample barrier-free public facility with ramps, tactile strips, and accessible restroom.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-08-19T05:02:49.107Z",
+    "updatedAt": "2026-12-21T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-06",
+    "qrCode": "NN-IND-006",
+    "name": "Sarwate Public Rain & Night Shelter",
+    "nameHi": "सरवटे सार्वजनिक वर्षा एवं रैन बसेरा",
+    "category": "Public Shelters",
+    "city": "Indore",
+    "zone": "Zone 2 - Transit Core",
+    "address": "Opposite Sarwate Bus Stand, Indore (Sample Location)",
+    "lat": 22.7128,
+    "lng": 75.8698,
+    "status": "open",
+    "openingHours": "Open 24 Hours",
+    "amenities": [
+      "Covered Roof",
+      "Seating Hall",
+      "First Aid Box",
+      "Drinking Water",
+      "Lockers"
+    ],
+    "accessibilityFeatures": [
+      "Ground floor entry",
+      "Wide corridor"
+    ],
+    "cleanlinessScore": 60,
+    "functionalityScore": 66,
+    "accessibilityScore": 62,
+    "maintenanceScore": 54,
+    "lastVerifiedAt": "2026-11-05T05:02:49.107Z",
+    "verifiedByCount": 6,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "rain",
+      "heat"
+    ],
+    "description": "Demo sample transit shelter for commuters, rain protection, and vulnerable citizens.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-08-09T05:02:49.107Z",
+    "updatedAt": "2026-11-05T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-07",
+    "qrCode": "NN-IND-007",
+    "name": "Geeta Bhawan BRTS Bus Shelter",
+    "nameHi": "गीता भवन बीआरटीएस बस शेल्टर",
+    "category": "Bus Shelters",
+    "city": "Indore",
+    "zone": "Zone 2 - East Central",
+    "address": "AB Road, Geeta Bhawan Square, Indore (Sample Location)",
+    "lat": 22.7176,
+    "lng": 75.8825,
+    "status": "open",
+    "openingHours": "05:30 AM - 11:30 PM",
+    "amenities": [
+      "Rainproof Canopy",
+      "Seating",
+      "Route Display Board",
+      "LED Lights",
+      "USB Port"
+    ],
+    "accessibilityFeatures": [
+      "Level boarding platform",
+      "Tactile edge tiles"
+    ],
+    "cleanlinessScore": 76,
+    "functionalityScore": 82,
+    "accessibilityScore": 78,
+    "maintenanceScore": 74,
+    "lastVerifiedAt": "2026-12-16T05:02:49.107Z",
+    "verifiedByCount": 16,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "rain"
+    ],
+    "description": "Demo sample iBus/BRTS covered shelter with weather protection and commuter seating.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-08-24T05:02:49.107Z",
+    "updatedAt": "2026-12-16T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-08",
+    "qrCode": "NN-IND-008",
+    "name": "Bhawarkuan Citizen Help Point",
+    "nameHi": "भंवरकुआं नागरिक सहायता केंद्र",
+    "category": "Public Help Points",
+    "city": "Indore",
+    "zone": "Zone 5 - South",
+    "address": "Bhawarkuan Square, AB Road, Indore (Sample Location)",
+    "lat": 22.6926,
+    "lng": 75.8676,
+    "status": "open",
+    "openingHours": "07:00 AM - 11:00 PM",
+    "amenities": [
+      "SOS Intercom",
+      "Emergency Phone List",
+      "First Aid Kit",
+      "CCTV Coverage",
+      "Help Desk"
+    ],
+    "accessibilityFeatures": [
+      "Roadside level entry",
+      "Low intercom button"
+    ],
+    "cleanlinessScore": 78,
+    "functionalityScore": 84,
+    "accessibilityScore": 74,
+    "maintenanceScore": 75,
+    "lastVerifiedAt": "2026-12-09T05:02:49.107Z",
+    "verifiedByCount": 9,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "rain"
+    ],
+    "description": "Demo sample student-corridor help kiosk for emergencies, directions, and safety support.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-23T05:02:49.107Z",
+    "updatedAt": "2026-12-09T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-09",
+    "qrCode": "NN-IND-009",
+    "name": "Palasia Solar Charging Kiosk",
+    "nameHi": "पलासिया सोलर चार्जिंग कियोस्क",
+    "category": "Public Charging Points",
+    "city": "Indore",
+    "zone": "Zone 2 - East Central",
+    "address": "Janjeerwala Square Pedestrian Deck, Indore (Sample Location)",
+    "lat": 22.7289,
+    "lng": 75.8821,
+    "status": "maintenance",
+    "openingHours": "06:00 AM - 10:00 PM",
+    "amenities": [
+      "Solar Roof",
+      "6 USB Ports",
+      "2 AC Sockets",
+      "Small Bench"
+    ],
+    "accessibilityFeatures": [
+      "Wheelchair reachable height"
+    ],
+    "cleanlinessScore": 72,
+    "functionalityScore": 42,
+    "accessibilityScore": 74,
+    "maintenanceScore": 45,
+    "lastVerifiedAt": "2026-11-28T05:02:49.107Z",
+    "verifiedByCount": 5,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "green"
+    ],
+    "description": "Demo sample solar-powered mobile charging station currently undergoing socket replacement.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-30T05:02:49.107Z",
+    "updatedAt": "2026-11-28T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-10",
+    "qrCode": "NN-IND-010",
+    "name": "Nehru Park Cooling Centre",
+    "nameHi": "नेहरू पार्क शीतलन केंद्र",
+    "category": "Cooling Centres",
+    "city": "Indore",
+    "zone": "Zone 2 - Central",
+    "address": "Regal Square, Nehru Park Gate 2, Indore (Sample Location)",
+    "lat": 22.7199,
+    "lng": 75.8712,
+    "status": "open",
+    "openingHours": "10:00 AM - 06:00 PM",
+    "amenities": [
+      "Misting & Desert Coolers",
+      "ORS Packets",
+      "Cold Drinking Water",
+      "Shaded Seating",
+      "First Aid"
+    ],
+    "accessibilityFeatures": [
+      "Ramp entry",
+      "Priority senior seating"
+    ],
+    "cleanlinessScore": 88,
+    "functionalityScore": 85,
+    "accessibilityScore": 84,
+    "maintenanceScore": 83,
+    "lastVerifiedAt": "2026-12-23T05:02:49.107Z",
+    "verifiedByCount": 18,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat",
+      "green"
+    ],
+    "description": "Demo sample summer heat-wave cooling centre with hydration and shaded rest.",
+    "isDemo": true,
+    "reviews": [
+      {
+        "id": "rev-3",
+        "userId": "usr-cit-1",
+        "userName": "Aarav Kulkarni",
+        "rating": 5,
+        "comment": "Essential spot during peak summer afternoons. (Sample review)",
+        "createdAt": "2026-12-22T05:02:49.107Z"
+      }
+    ],
+    "createdAt": "2026-09-13T05:02:49.107Z",
+    "updatedAt": "2026-12-23T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-11",
+    "qrCode": "NN-IND-011",
+    "name": "Rau Circle Drinking Water Booth",
+    "nameHi": "राऊ सर्कल पेयजल बूथ",
+    "category": "Drinking Water Points",
+    "city": "Indore",
+    "zone": "Zone 6 - Rau Outskirts",
+    "address": "AB Road, Near Rau Circle Bus Stop, Indore (Sample Location)",
+    "lat": 22.6428,
+    "lng": 75.8055,
+    "status": "closed",
+    "openingHours": "07:00 AM - 08:00 PM",
+    "amenities": [
+      "Overhead Tank",
+      "Dual Steel Taps"
+    ],
+    "accessibilityFeatures": [
+      "Roadside access"
+    ],
+    "cleanlinessScore": 44,
+    "functionalityScore": 30,
+    "accessibilityScore": 48,
+    "maintenanceScore": 35,
+    "lastVerifiedAt": "2026-10-20T05:02:49.107Z",
+    "verifiedByCount": 3,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat"
+    ],
+    "description": "Demo sample water booth in an underserved peripheral zone; pump repair pending.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-07-20T05:02:49.107Z",
+    "updatedAt": "2026-10-20T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-12",
+    "qrCode": "NN-IND-012",
+    "name": "Annapurna Road Public Toilet",
+    "nameHi": "अन्नपूर्णा रोड सार्वजनिक शौचालय",
+    "category": "Public Toilets",
+    "city": "Indore",
+    "zone": "Zone 3 - West",
+    "address": "Near Annapurna Temple Gate, Indore (Sample Location)",
+    "lat": 22.6974,
+    "lng": 75.8331,
+    "status": "open",
+    "openingHours": "06:00 AM - 10:00 PM",
+    "amenities": [
+      "Men/Women Sections",
+      "Water Supply",
+      "Soap Dispenser"
+    ],
+    "accessibilityFeatures": [
+      "Single-step entrance"
+    ],
+    "cleanlinessScore": 62,
+    "functionalityScore": 70,
+    "accessibilityScore": 52,
+    "maintenanceScore": 60,
+    "lastVerifiedAt": "2026-11-23T05:02:49.107Z",
+    "verifiedByCount": 4,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [],
+    "description": "Demo sample neighborhood toilet facility needing fresh citizen verification.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-08-09T05:02:49.107Z",
+    "updatedAt": "2026-11-23T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-13",
+    "qrCode": "NN-IND-013",
+    "name": "Pipliyapala Regional Park Green Belt",
+    "nameHi": "पिपलियापाला रीजनल पार्क हरित क्षेत्र",
+    "category": "Parks and Green Spaces",
+    "city": "Indore",
+    "zone": "Zone 5 - South",
+    "address": "Ring Road, Pipliyapala Lakefront, Indore (Sample Location)",
+    "lat": 22.6815,
+    "lng": 75.8623,
+    "status": "open",
+    "openingHours": "06:00 AM - 09:00 PM",
+    "amenities": [
+      "Lakeside Promenade",
+      "Native Trees",
+      "Solar Lamps",
+      "Restrooms",
+      "Water Kiosk"
+    ],
+    "accessibilityFeatures": [
+      "Wide level walkway",
+      "Ramp access at main gate"
+    ],
+    "cleanlinessScore": 80,
+    "functionalityScore": 84,
+    "accessibilityScore": 78,
+    "maintenanceScore": 79,
+    "lastVerifiedAt": "2026-12-17T05:02:49.107Z",
+    "verifiedByCount": 15,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "heat",
+      "green"
+    ],
+    "description": "Demo sample lakefront green lung supporting urban biodiversity and cool microclimate.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-06-30T05:02:49.107Z",
+    "updatedAt": "2026-12-17T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ind-14",
+    "qrCode": "NN-IND-014",
+    "name": "Sudama Nagar Covered Bus Stop",
+    "nameHi": "सुदामा नगर आच्छादित बस स्टॉप",
+    "category": "Bus Shelters",
+    "city": "Indore",
+    "zone": "Zone 3 - West",
+    "address": "Sector D Main Road, Sudama Nagar, Indore (Sample Location)",
+    "lat": 22.6894,
+    "lng": 75.8257,
+    "status": "open",
+    "openingHours": "Open 24 Hours",
+    "amenities": [
+      "Tin Roof Shed",
+      "Metal Bench"
+    ],
+    "accessibilityFeatures": [
+      "Curb ramp missing"
+    ],
+    "cleanlinessScore": 54,
+    "functionalityScore": 60,
+    "accessibilityScore": 40,
+    "maintenanceScore": 48,
+    "lastVerifiedAt": "2026-10-27T05:02:49.107Z",
+    "verifiedByCount": 2,
+    "assignedOperatorId": "usr-op-indore",
+    "climateModes": [
+      "rain"
+    ],
+    "description": "Demo sample residential bus shelter with outdated verification and accessibility upgrade needed.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-06-10T05:02:49.107Z",
+    "updatedAt": "2026-10-27T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-01",
+    "qrCode": "NN-UJJ-001",
+    "name": "Mahakal Lok Cooling & Hydration Hall",
+    "nameHi": "महाकाल लोक शीतलन एवं जलपान केंद्र",
+    "category": "Cooling Centres",
+    "city": "Ujjain",
+    "zone": "Zone A - Mahakal",
+    "address": "Nandi Dwar Plaza, Mahakal Lok Corridor, Ujjain (Sample Location)",
+    "lat": 23.1828,
+    "lng": 75.7682,
+    "status": "open",
+    "openingHours": "06:00 AM - 10:30 PM",
+    "amenities": [
+      "Mist Fans",
+      "RO Drinking Water",
+      "ORS Station",
+      "Shaded Marble Seating",
+      "First Aid"
+    ],
+    "accessibilityFeatures": [
+      "Step-free corridor",
+      "Wheelchair bay",
+      "Clear signage"
+    ],
+    "cleanlinessScore": 91,
+    "functionalityScore": 89,
+    "accessibilityScore": 90,
+    "maintenanceScore": 87,
+    "lastVerifiedAt": "2026-12-24T05:02:49.107Z",
+    "verifiedByCount": 27,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "heat",
+      "rain"
+    ],
+    "description": "Demo sample high-footfall pilgrim cooling and hydration pavilion.",
+    "isDemo": true,
+    "reviews": [
+      {
+        "id": "rev-4",
+        "userId": "usr-cit-2",
+        "userName": "Priya Sharma",
+        "rating": 5,
+        "comment": "Very helpful during hot darshan queue hours. (Sample review)",
+        "createdAt": "2026-12-24T05:02:49.107Z"
+      }
+    ],
+    "createdAt": "2026-08-19T05:02:49.107Z",
+    "updatedAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-02",
+    "qrCode": "NN-UJJ-002",
+    "name": "Ram Ghat Public Toilet Block",
+    "nameHi": "राम घाट सार्वजनिक शौचालय ब्लॉक",
+    "category": "Public Toilets",
+    "city": "Ujjain",
+    "zone": "Zone A - Riverfront",
+    "address": "Near Ram Ghat Steps, Shipra Riverfront, Ujjain (Sample Location)",
+    "lat": 23.1886,
+    "lng": 75.7634,
+    "status": "open",
+    "openingHours": "05:00 AM - 10:00 PM",
+    "amenities": [
+      "Changing Room",
+      "Separate Sections",
+      "Running Water",
+      "Attendant Desk"
+    ],
+    "accessibilityFeatures": [
+      "Ramp at upper lane"
+    ],
+    "cleanlinessScore": 70,
+    "functionalityScore": 74,
+    "accessibilityScore": 64,
+    "maintenanceScore": 68,
+    "lastVerifiedAt": "2026-12-11T05:02:49.107Z",
+    "verifiedByCount": 12,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [],
+    "description": "Demo sample riverfront sanitation block used by citizens and visitors.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-03T05:02:49.107Z",
+    "updatedAt": "2026-12-11T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-03",
+    "qrCode": "NN-UJJ-003",
+    "name": "Freeganj Tower Water Point",
+    "nameHi": "फ्रीगंज टावर पेयजल केंद्र",
+    "category": "Drinking Water Points",
+    "city": "Ujjain",
+    "zone": "Zone B - Freeganj",
+    "address": "Tower Chowk, Freeganj Market, Ujjain (Sample Location)",
+    "lat": 23.1802,
+    "lng": 75.7885,
+    "status": "open",
+    "openingHours": "07:00 AM - 10:00 PM",
+    "amenities": [
+      "RO Dispenser",
+      "Cool Water Tap",
+      "Stainless Steel Basin"
+    ],
+    "accessibilityFeatures": [
+      "Level pavement access"
+    ],
+    "cleanlinessScore": 78,
+    "functionalityScore": 82,
+    "accessibilityScore": 70,
+    "maintenanceScore": 74,
+    "lastVerifiedAt": "2026-12-20T05:02:49.107Z",
+    "verifiedByCount": 10,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "heat"
+    ],
+    "description": "Demo sample market-square drinking water kiosk for daily shoppers.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-13T05:02:49.107Z",
+    "updatedAt": "2026-12-20T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-04",
+    "qrCode": "NN-UJJ-004",
+    "name": "Kothi Palace Green Park",
+    "nameHi": "कोठी पैलेस हरित उद्यान",
+    "category": "Parks and Green Spaces",
+    "city": "Ujjain",
+    "zone": "Zone C - Kothi Road",
+    "address": "Kothi Road Civic Lawns, Ujjain (Sample Location)",
+    "lat": 23.1688,
+    "lng": 75.7921,
+    "status": "open",
+    "openingHours": "05:30 AM - 08:30 PM",
+    "amenities": [
+      "Shade Trees",
+      "Jogging Path",
+      "Benches",
+      "Herb Garden",
+      "Water Tap"
+    ],
+    "accessibilityFeatures": [
+      "Flat gravel-free track"
+    ],
+    "cleanlinessScore": 83,
+    "functionalityScore": 80,
+    "accessibilityScore": 76,
+    "maintenanceScore": 78,
+    "lastVerifiedAt": "2026-12-18T05:02:49.107Z",
+    "verifiedByCount": 13,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "heat",
+      "green"
+    ],
+    "description": "Demo sample green space offering shaded morning walks and cooler air.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-08-09T05:02:49.107Z",
+    "updatedAt": "2026-12-18T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-05",
+    "qrCode": "NN-UJJ-005",
+    "name": "Nanakheda Shaded Bus Shelter",
+    "nameHi": "नानाखेड़ा आच्छादित बस शेल्टर",
+    "category": "Bus Shelters",
+    "city": "Ujjain",
+    "zone": "Zone D - Nanakheda",
+    "address": "Nanakheda Inter-State Bus Stand Road, Ujjain (Sample Location)",
+    "lat": 23.1538,
+    "lng": 75.7866,
+    "status": "open",
+    "openingHours": "Open 24 Hours",
+    "amenities": [
+      "Extended Roof",
+      "Seating",
+      "Night Lights",
+      "Route Chart"
+    ],
+    "accessibilityFeatures": [
+      "Curb ramp",
+      "Wide waiting area"
+    ],
+    "cleanlinessScore": 72,
+    "functionalityScore": 76,
+    "accessibilityScore": 74,
+    "maintenanceScore": 70,
+    "lastVerifiedAt": "2026-12-08T05:02:49.107Z",
+    "verifiedByCount": 8,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "rain"
+    ],
+    "description": "Demo sample transit shelter serving inter-city and local passengers.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-18T05:02:49.107Z",
+    "updatedAt": "2026-12-08T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-06",
+    "qrCode": "NN-UJJ-006",
+    "name": "Harsiddhi Pilgrim Resting Pavilion",
+    "nameHi": "हरसिद्धि यात्री विश्राम मंडप",
+    "category": "Public Resting Spaces",
+    "city": "Ujjain",
+    "zone": "Zone A - Mahakal",
+    "address": "Harsiddhi Marg, Old Ujjain (Sample Location)",
+    "lat": 23.1846,
+    "lng": 75.7642,
+    "status": "open",
+    "openingHours": "06:00 AM - 09:30 PM",
+    "amenities": [
+      "Shaded Shed",
+      "Bench Rows",
+      "Shoe Rack",
+      "Fans"
+    ],
+    "accessibilityFeatures": [
+      "Ground level entry"
+    ],
+    "cleanlinessScore": 74,
+    "functionalityScore": 72,
+    "accessibilityScore": 68,
+    "maintenanceScore": 66,
+    "lastVerifiedAt": "2026-12-02T05:02:49.107Z",
+    "verifiedByCount": 6,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "heat",
+      "rain"
+    ],
+    "description": "Demo sample shaded resting space for families and elderly visitors.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-28T05:02:49.107Z",
+    "updatedAt": "2026-12-02T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-07",
+    "qrCode": "NN-UJJ-007",
+    "name": "Ujjain Junction Accessible Help Centre",
+    "nameHi": "उज्जैन जंक्शन सुगम सहायता केंद्र",
+    "category": "Wheelchair Accessible Facilities",
+    "city": "Ujjain",
+    "zone": "Zone B - Station",
+    "address": "Platform 1 Forecourt, Ujjain Junction (Sample Location)",
+    "lat": 23.1783,
+    "lng": 75.7819,
+    "status": "open",
+    "openingHours": "Open 24 Hours",
+    "amenities": [
+      "Wheelchair Ramp",
+      "Accessible Toilet",
+      "Wheelchair Assist",
+      "Help Desk"
+    ],
+    "accessibilityFeatures": [
+      "Tactile paving",
+      "Wide entrance",
+      "Braille room plates"
+    ],
+    "cleanlinessScore": 80,
+    "functionalityScore": 82,
+    "accessibilityScore": 92,
+    "maintenanceScore": 77,
+    "lastVerifiedAt": "2026-12-22T05:02:49.107Z",
+    "verifiedByCount": 15,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "rain"
+    ],
+    "description": "Demo sample barrier-free transit support facility near the railway forecourt.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-08T05:02:49.107Z",
+    "updatedAt": "2026-12-22T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-08",
+    "qrCode": "NN-UJJ-008",
+    "name": "Dewas Gate Safe Public Shelter",
+    "nameHi": "देवास गेट सुरक्षित सार्वजनिक आश्रय",
+    "category": "Public Shelters",
+    "city": "Ujjain",
+    "zone": "Zone B - Dewas Gate",
+    "address": "Near Dewas Gate Bus Stand, Ujjain (Sample Location)",
+    "lat": 23.1795,
+    "lng": 75.7791,
+    "status": "open",
+    "openingHours": "Open 24 Hours",
+    "amenities": [
+      "Rainproof Structure",
+      "Waiting Hall",
+      "Drinking Water",
+      "Lighting"
+    ],
+    "accessibilityFeatures": [
+      "Wide gate"
+    ],
+    "cleanlinessScore": 56,
+    "functionalityScore": 62,
+    "accessibilityScore": 58,
+    "maintenanceScore": 50,
+    "lastVerifiedAt": "2026-10-30T05:02:49.107Z",
+    "verifiedByCount": 4,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "rain",
+      "heat"
+    ],
+    "description": "Demo sample weather shelter needing overdue inspection and drainage cleaning.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-07-30T05:02:49.107Z",
+    "updatedAt": "2026-10-30T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-09",
+    "qrCode": "NN-UJJ-009",
+    "name": "Gopal Mandir Citizen Help Point",
+    "nameHi": "गोपाल मंदिर नागरिक सहायता बिंदु",
+    "category": "Public Help Points",
+    "city": "Ujjain",
+    "zone": "Zone A - Heritage",
+    "address": "Gopal Mandir Square, Ujjain (Sample Location)",
+    "lat": 23.1869,
+    "lng": 75.7712,
+    "status": "open",
+    "openingHours": "07:30 AM - 09:30 PM",
+    "amenities": [
+      "Lost & Found Desk",
+      "Emergency Contacts",
+      "First Aid Kit",
+      "Drinking Water"
+    ],
+    "accessibilityFeatures": [
+      "Level counter height"
+    ],
+    "cleanlinessScore": 76,
+    "functionalityScore": 80,
+    "accessibilityScore": 70,
+    "maintenanceScore": 72,
+    "lastVerifiedAt": "2026-12-15T05:02:49.107Z",
+    "verifiedByCount": 7,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [],
+    "description": "Demo sample heritage-zone help booth for citizens and tourists.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-09-20T05:02:49.107Z",
+    "updatedAt": "2026-12-15T05:02:49.107Z"
+  },
+  {
+    "id": "fac-ujj-10",
+    "qrCode": "NN-UJJ-010",
+    "name": "Vikram University Charging Kiosk",
+    "nameHi": "विक्रम विश्वविद्यालय चार्जिंग कियोस्क",
+    "category": "Public Charging Points",
+    "city": "Ujjain",
+    "zone": "Zone C - Kothi Road",
+    "address": "University Main Gate Plaza, Ujjain (Sample Location)",
+    "lat": 23.1642,
+    "lng": 75.7897,
+    "status": "open",
+    "openingHours": "08:00 AM - 08:00 PM",
+    "amenities": [
+      "Solar Panel Canopy",
+      "8 USB Charging Ports",
+      "2 Laptop Points",
+      "Bench"
+    ],
+    "accessibilityFeatures": [
+      "Side wheelchair clearance"
+    ],
+    "cleanlinessScore": 82,
+    "functionalityScore": 79,
+    "accessibilityScore": 76,
+    "maintenanceScore": 74,
+    "lastVerifiedAt": "2026-11-26T05:02:49.107Z",
+    "verifiedByCount": 6,
+    "assignedOperatorId": "usr-op-ujjain",
+    "climateModes": [
+      "green"
+    ],
+    "description": "Demo sample solar charging kiosk for students and commuters.",
+    "isDemo": true,
+    "reviews": [],
+    "createdAt": "2026-10-03T05:02:49.107Z",
+    "updatedAt": "2026-11-26T05:02:49.107Z"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ACT-my5f2tcv-XGNS",
+    "userId": "usr-cit-my5f2t49-MTWQ",
+    "userName": "Urvashi Jothe",
+    "role": "citizen",
+    "type": "signup",
+    "message": "Joined NagrikNow as a citizen in Indore",
+    "facilityId": null,
+    "createdAt": "2026-12-27T05:37:46.016Z"
+  },
+  {
+    "id": "ACT-1",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "role": "citizen",
+    "type": "complaint",
+    "message": "Reported accessibility issue at Sudama Nagar Covered Bus Stop (Indore)",
+    "facilityId": "fac-ind-14",
+    "createdAt": "2026-12-26T05:02:49.107Z"
+  },
+  {
+    "id": "ACT-2",
+    "userId": "usr-cit-1",
+    "userName": "Aarav Kulkarni",
+    "role": "citizen",
+    "type": "verification",
+    "message": "Verified 56 Dukan Chilled Water ATM via QR NN-IND-002 (+15 pts)",
+    "facilityId": "fac-ind-02",
+    "createdAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "ACT-3",
+    "userId": "usr-cit-2",
+    "userName": "Priya Sharma",
+    "role": "citizen",
+    "type": "complaint",
+    "message": "Reported waterlogging at Dewas Gate Safe Public Shelter (Ujjain)",
+    "facilityId": "fac-ujj-08",
+    "createdAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "ACT-4",
+    "userId": "usr-op-indore",
+    "userName": "Rajesh Verma",
+    "role": "operator",
+    "type": "maintenance",
+    "message": "Updated complaint CMP-1001 to In Progress",
+    "facilityId": "fac-ind-09",
+    "createdAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "ACT-5",
+    "userId": "usr-cit-2",
+    "userName": "Priya Sharma",
+    "role": "citizen",
+    "type": "verification",
+    "message": "Verified Mahakal Lok Cooling & Hydration Hall via QR NN-UJJ-001 (+15 pts)",
+    "facilityId": "fac-ujj-01",
+    "createdAt": "2026-12-24T05:02:49.107Z"
+  }
+]

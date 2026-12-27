@@ -1,0 +1,58 @@
+[
+  {
+    "id": "MNT-3001",
+    "facilityId": "fac-ind-09",
+    "facilityName": "Palasia Solar Charging Kiosk",
+    "city": "Indore",
+    "assignedOperatorId": "usr-op-indore",
+    "title": "Replace 3 faulty USB-C/A sockets",
+    "status": "In Progress",
+    "priority": "Medium",
+    "notes": "Panel tested; replacing weatherproof socket strip.",
+    "dueDate": "2026-12-30",
+    "createdAt": "2026-12-20T05:02:49.107Z",
+    "updatedAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "MNT-3002",
+    "facilityId": "fac-ind-11",
+    "facilityName": "Rau Circle Drinking Water Booth",
+    "city": "Indore",
+    "assignedOperatorId": "usr-op-indore",
+    "title": "Repair booster pump & flush RO tank",
+    "status": "Pending",
+    "priority": "High",
+    "notes": "Awaiting pump seal replacement part.",
+    "dueDate": "2026-12-29",
+    "createdAt": "2026-12-22T05:02:49.107Z",
+    "updatedAt": "2026-12-22T05:02:49.107Z"
+  },
+  {
+    "id": "MNT-3003",
+    "facilityId": "fac-ujj-08",
+    "facilityName": "Dewas Gate Safe Public Shelter",
+    "city": "Ujjain",
+    "assignedOperatorId": "usr-op-ujjain",
+    "title": "Clear perimeter drain & repaint shelter roof",
+    "status": "Pending",
+    "priority": "High",
+    "notes": "Pre-rain desilting priority.",
+    "dueDate": "2026-12-31",
+    "createdAt": "2026-12-24T05:02:49.107Z",
+    "updatedAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "MNT-3004",
+    "facilityId": "fac-ujj-02",
+    "facilityName": "Ram Ghat Public Toilet Block",
+    "city": "Ujjain",
+    "assignedOperatorId": "usr-op-ujjain",
+    "title": "Restock soap dispensers & check plumbing",
+    "status": "Completed",
+    "priority": "Low",
+    "notes": "Completed and signed off by zone supervisor.",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-13T05:02:49.107Z",
+    "updatedAt": "2026-12-15T05:02:49.107Z"
+  }
+]

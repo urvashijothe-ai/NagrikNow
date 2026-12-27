@@ -1,0 +1,38 @@
+[
+  {
+    "id": "NTF-my5f2tbo-B21E",
+    "userId": "usr-cit-my5f2t49-MTWQ",
+    "title": "Welcome to NagrikNow!",
+    "message": "Explore public facilities, verify conditions via QR, and report civic issues to earn points.",
+    "type": "info",
+    "read": false,
+    "createdAt": "2026-12-27T05:37:45.972Z"
+  },
+  {
+    "id": "NTF-1",
+    "userId": "usr-cit-1",
+    "title": "Complaint CMP-1001 is In Progress",
+    "message": "Operator Rajesh Verma started wiring checks at Palasia Solar Charging Kiosk.",
+    "read": false,
+    "type": "status",
+    "createdAt": "2026-12-24T05:02:49.107Z"
+  },
+  {
+    "id": "NTF-2",
+    "userId": "usr-cit-1",
+    "title": "+15 Reward Points Earned",
+    "message": "Thank you for verifying 56 Dukan Chilled Water ATM!",
+    "read": true,
+    "type": "reward",
+    "createdAt": "2026-12-25T05:02:49.107Z"
+  },
+  {
+    "id": "NTF-3",
+    "userId": "usr-cit-2",
+    "title": "Complaint CMP-1005 Resolved",
+    "message": "Ram Ghat Public Toilet Block soap dispenser has been refilled and cleaned.",
+    "read": false,
+    "type": "status",
+    "createdAt": "2026-12-15T05:02:49.107Z"
+  }
+]
